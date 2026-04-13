@@ -1,4 +1,6 @@
 # 📊 **Food Manufacturing Company – Data Infrastructure & Sales Performance Analytics**
+## 🔒 **Note**
+Client details have been anonymised for confidentiality.
 
 ## 📑 Table of Contents
 
@@ -18,7 +20,7 @@
 - [Business Impact](#-business-impact)
 - [Analytical Approach](#-analytical-approach)
 - [Project Assets](#-project-assets)
-- [Note](#-note)
+
   
 ## 📖 **Overview**
 
@@ -188,6 +190,4 @@ This project reflects my approach to analytics:
 
 ---
 
-## 🔒 **Note**
 
-Client details have been anonymised for confidentiality.
